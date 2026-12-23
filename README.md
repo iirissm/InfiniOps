@@ -85,3 +85,7 @@ Useful entry points:
 ## License
 
 See [LICENSE](LICENSE).
+
+## Notes for Reviewers
+
+Companion InfiniLM Draft PR: https://github.com/InfiniTensor/InfiniLM/pull/677 (depends on this PR and a subsequent InfiniCore reference update).
